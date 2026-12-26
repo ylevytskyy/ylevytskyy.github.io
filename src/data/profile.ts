@@ -65,6 +65,40 @@ export const PROFILE = {
   ] as SkillCategory[],
   featuredProjects: [
     {
+      id: "wisetalk",
+      codename: "PROJECT: WISE-TALK",
+      title: "End-to-End Encrypted Messenger with Voice & Video Calls",
+      subtitle: "Expo app for iOS, Android and web, NestJS microservice backend and a shared Rust crypto core (unreleased, audit pending)",
+      period: "Oct 2026 – Present",
+      tech: ["Expo", "React Native", "NestJS", "Rust", "OpenMLS", "LiveKit", "gRPC", "PostgreSQL", "TypeScript"],
+      metrics: [
+        "Every chat is an MLS group of devices; the server relays only ciphertext",
+        "Call media keys derived from the same MLS group; group calls up to 32 people",
+        "Contact discovery hides phone numbers from the server (OPRF, RFC 9497)",
+        "Multi-device linking by QR code with 30 days of history"
+      ],
+      description:
+        "Built solo: the Expo client, the NestJS microservice backend and the Rust crypto core on OpenMLS. Not yet released and not independently audited; the public repository is a code snapshot.",
+      githubUrl: "https://github.com/ylevytskyy/wisetalk-app"
+    },
+    {
+      id: "wisesip",
+      codename: "PROJECT: WISE-SIP",
+      title: "Video SIP SDK in Rust",
+      subtitle: "From-scratch SIP/RTP/H.264 stack behind one C ABI, with native SDKs for Swift, Kotlin, .NET, Python and Expo",
+      period: "Dec 2026 – Present",
+      tech: ["Rust", "SIP", "RTP / SRTP", "H.264", "Swift", "Kotlin", ".NET", "Python", "CallKit"],
+      metrics: [
+        "About 140,000 lines of Rust; 52 commits, all authored solo",
+        "Own SIP stack, jitter buffer and H.264 encoder/decoder, no legacy C SIP library",
+        "Voice and video, SRTP, several accounts, E2E-encrypted chat, push wake-up",
+        "Scripted gates place real video calls through an Asterisk PBX"
+      ],
+      description:
+        "Designed and wrote the whole SDK for intercom and calling apps: the Rust core, the C ABI and the platform SDKs. Pre-1.0 and public on GitHub.",
+      githubUrl: "https://github.com/ylevytskyy/WiseSip"
+    },
+    {
       id: "tas-telephony",
       codename: "PROJECT: CYBER-TAS",
       title: "B2B Telephony Bureau Platform & Engine",
